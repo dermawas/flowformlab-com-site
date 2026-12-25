@@ -4,7 +4,7 @@ title: "Who Said What: Transcribing Meetings on My Own Laptop with Whisper and p
 date: "2026-12-25 11:00:00 +0700"
 categories: ["notes"]
 tags: ["whisper","pyannote","transcription","local ai","meetings","python"]
-published: false
+published: true
 toc: true
 toc_label: "Jump to section"
 description: "How I turn a meeting recording into text with a speaker on every line, using Whisper and pyannote on an ordinary laptop with no graphics card. The two scripts, how long it takes, and the mistakes that cost me the most time."
