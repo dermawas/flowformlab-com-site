@@ -88,6 +88,18 @@ If you're considering bringing AI into your own project management practice, her
 - **Protect sensitive information.** Know your organization's policies, and don't share confidential data carelessly.
 - **Reinvest the time.** The real payoff isn't doing more tasks. It's spending the hours you save on the work that needs you.
 
+## Update, December 2026: What Three More Months Taught Me
+
+Three months on, a few habits are new, and most of them came from something going wrong.
+
+- **Quote first, summarize second.** An AI summary can change who does what without anyone noticing. I've seen a sentence come back meaning the opposite of what was said. So when a line says who asked, who owns something, or what was agreed, I want the person's exact words next to it.
+- **Check me too.** I asked the AI to check what I tell it against the written record, not just take my word for it. Dates and who-said-what are where memory slips, mine included.
+- **Keep the memory in files, not in the chat.** A chat forgets. What is open, what was decided and what comes next now live in plain files. If a new session can't pick up the work by reading those files, it wasn't really written down.
+- **Put reminders in the calendar.** Anything waiting on someone else gets a calendar entry with a date. A reminder that only lives in a chat dies with the chat.
+- **Know who said it.** My transcripts now carry a speaker on each line, and I put the names in myself after listening to each voice. I wrote up how that works in [Who Said What](/notes/2026/12/25/who-said-what-transcribing-meetings-on-my-own-laptop.html).
+
+The rule underneath hasn't changed. The AI drafts, I check, and I'm the one who sends it.
+
 ## A Teammate, Not a Replacement
 
 Project management has always been about people, clarity, and momentum. AI hasn't changed that. It has removed a lot of the friction that used to stand between me and those priorities.
