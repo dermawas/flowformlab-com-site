@@ -16,7 +16,7 @@ toc: true
 toc_label: Jump to section
 toc_icon: cog
 author: Archiles
-published: true
+published: false
 ---
 # Project Log: n8n Ghost Writer Automation with Local LLM (Ollama)
 

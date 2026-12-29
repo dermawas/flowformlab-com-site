@@ -1,3 +1,7 @@
+{%- if page.categories contains "fiction" or page.url == "/fiction/" -%}
+<!-- The story is for readers of the site, not for search results -->
+<meta name="robots" content="noindex, follow">
+{%- endif -%}
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
 <link rel="icon" href="/assets/images/favicon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" sizes="any">

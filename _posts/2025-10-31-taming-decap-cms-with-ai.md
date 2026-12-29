@@ -11,7 +11,7 @@ tags:
 - ai-working-style
 - vibe-coding
 description: How I built a working Decap CMS with GitHub OAuth despite not being a coder — and what building with AI really feels like.
-published: true
+published: false
 ---
 I didn’t set out to become a developer.  
 I wanted a simple personal lab — a place to document real projects, thinking, and learning in public.

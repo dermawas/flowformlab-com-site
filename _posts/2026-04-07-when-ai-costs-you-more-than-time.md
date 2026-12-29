@@ -17,7 +17,7 @@ author: "Archiles"
 
 ## Background
 
-I have been building a private infrastructure hub on an OCI Always Free VM — WireGuard, L2TP/IPSec, self-hosted password vault, accounting, DNS, monitoring. The full story of how that came together is in a separate piece written later, once the build was complete: [The Accidental Platform →](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub/)
+I have been building a private infrastructure hub on an OCI Always Free VM — WireGuard, L2TP/IPSec, self-hosted password vault, accounting, DNS, monitoring. The full story of how that came together is in a separate piece written later, once the build was complete: [The Accidental Platform →](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub.html)
 
 This article is about one specific chapter of that journey — the one that went wrong. I'm writing it while it's still fresh.
 
@@ -156,7 +156,7 @@ If the answer is "you can't test it until later" — that is a design problem, n
 
 ### On naming ChatGPT specifically
 
-I want to be precise here. ChatGPT was not bad. For much of this project — WireGuard setup, Telegram bot scripting, bash automation, documentation — it was genuinely useful. The article I wrote about building the Telegram-MikroTik workflow exists because of it: [The AI Architect: Wrestling ChatGPT into Building a Robust Telegram-to-MikroTik Workflow →](/notes/2025/11/21/the-ai-architect-wrestling-chatgpt-into-building-a-robust-telegram-to-mikrotik-workflow/)
+I want to be precise here. ChatGPT was not bad. For much of this project — WireGuard setup, Telegram bot scripting, bash automation, documentation — it was genuinely useful. The article I wrote about building the Telegram-MikroTik workflow exists because of it: [The AI Architect: Wrestling ChatGPT into Building a Robust Telegram-to-MikroTik Workflow →](/notes/2025/11/21/the-ai-architect-wrestling-chatgpt-into-building-a-robust-telegram-to-mikrotik-workflow.html)
 
 What failed was a specific architectural judgment call — one that required understanding CGNAT, public IP reachability, and how ISPs handle inbound connections. That is context-dependent, real-world knowledge that AI cannot reliably verify from within a conversation.
 
@@ -202,5 +202,5 @@ That one question would have saved me two weeks and a holiday in traffic.
 ---
 
 *This article is part of the OCI infrastructure series:*
-- *[The Accidental Platform →](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub/)* — the full infrastructure build, written after everything was complete
-- *[The AI Architect: Wrestling ChatGPT into Building a Robust Telegram-to-MikroTik Workflow →](/notes/2025/11/21/the-ai-architect-wrestling-chatgpt-into-building-a-robust-telegram-to-mikrotik-workflow/)* — building the Telegram control system
+- *[The Accidental Platform →](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub.html)* — the full infrastructure build, written after everything was complete
+- *[The AI Architect: Wrestling ChatGPT into Building a Robust Telegram-to-MikroTik Workflow →](/notes/2025/11/21/the-ai-architect-wrestling-chatgpt-into-building-a-robust-telegram-to-mikrotik-workflow.html)* — building the Telegram control system

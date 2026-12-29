@@ -11,13 +11,13 @@ description: "Instead of trusting a third-party app with my real spending data, 
 author: "Archiles"
 ---
 
-**TL;DR:** I built a React Native app that photographs a receipt, has AI split it into line items, and syncs each one straight into the same GnuCash ledger [running on the OCI hub from the last post](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub/) — no manual re-entry, no new server. Built mostly with Claude Code. The interesting bugs only showed up once it was on a real phone, and one of them sent me back to add a small safety-net script to the infrastructure side.
+**TL;DR:** I built a React Native app that photographs a receipt, has AI split it into line items, and syncs each one straight into the same GnuCash ledger [running on the OCI hub from the last post](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub.html) — no manual re-entry, no new server. Built mostly with Claude Code. The interesting bugs only showed up once it was on a real phone, and one of them sent me back to add a small safety-net script to the infrastructure side.
 
 ---
 
 ## The gap the last post left open
 
-In [The Accidental Platform](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub/) I described GnuCash + PostgreSQL running on the same free OCI VM as everything else — reachable from any device on the VPN, no Dropbox device limit, no subscription.
+In [The Accidental Platform](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub.html) I described GnuCash + PostgreSQL running on the same free OCI VM as everything else — reachable from any device on the VPN, no Dropbox device limit, no subscription.
 
 That solved *storage*. It didn't solve *entry*.
 
@@ -86,7 +86,7 @@ Nothing here is exotic. It's the same discipline as the last post: before adding
 | Standalone backend | Supabase (Postgres, auth) |
 | AI receipt scanning | Server-proxied vision model call, no client-held keys |
 | GnuCash Sync transport | Self-hosted PostgREST on the OCI hub |
-| Ledger | The same GnuCash + PostgreSQL from [the last post](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub/) |
+| Ledger | The same GnuCash + PostgreSQL from [the last post](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub.html) |
 | Date-integrity check | Weekly cron + on-demand Telegram command, same bot as everything else |
 | Distribution | Direct APK via GitHub Releases (Play Store: not yet) |
 
@@ -98,4 +98,4 @@ It's a market-test beta, not on Google Play yet — direct APK install, GnuCash 
 
 ---
 
-*The infrastructure this syncs into:* [The Accidental Platform: How One Free Server Grew Into a Private Infrastructure Hub →](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub/)
+*The infrastructure this syncs into:* [The Accidental Platform: How One Free Server Grew Into a Private Infrastructure Hub →](/notes/2026/06/01/the-accidental-platform-how-one-free-server-grew-into-a-private-infrastructure-hub.html)

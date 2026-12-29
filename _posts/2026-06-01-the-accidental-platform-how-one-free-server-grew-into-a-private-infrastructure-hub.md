@@ -91,7 +91,7 @@ The right answer was in front of me the whole time: reuse the OCI VM as a centra
 
 **Capability reused:** The same VM that ran WireGuard now also runs L2TP. No second server. No extra cost.
 
-I wrote the full story of that mistake — and what it taught me about working with AI — in a companion piece: [When ChatGPT Cost Me Two Weeks and a Holiday in Traffic →](/notes/2026/04/07/when-ai-costs-you-more-than-time/)
+I wrote the full story of that mistake — and what it taught me about working with AI — in a companion piece: [When ChatGPT Cost Me Two Weeks and a Holiday in Traffic →](/notes/2026/04/07/when-ai-costs-you-more-than-time.html)
 
 ### KeePass + WebDAV — Dropbox hit its limit
 
@@ -127,7 +127,7 @@ No device limit. No third party with access to my vault.
 
 **Capability reused:** Telegram — something I was already using — became the monitoring and control plane. No paid uptime service. No new dashboard.
 
-The full story of building that Telegram bot is here: [The AI Architect: Wrestling ChatGPT into Building a Robust Telegram-to-MikroTik Workflow →](/notes/2025/11/21/the-ai-architect-wrestling-chatgpt-into-building-a-robust-telegram-to-mikrotik-workflow/)
+The full story of building that Telegram bot is here: [The AI Architect: Wrestling ChatGPT into Building a Robust Telegram-to-MikroTik Workflow →](/notes/2025/11/21/the-ai-architect-wrestling-chatgpt-into-building-a-robust-telegram-to-mikrotik-workflow.html)
 
 ---
 
@@ -198,6 +198,6 @@ Now I don't forget.
 
 ---
 
-*The AI lesson in full:* [When ChatGPT Cost Me Two Weeks and a Holiday in Traffic →](/notes/2026/04/07/when-ai-costs-you-more-than-time/)
+*The AI lesson in full:* [When ChatGPT Cost Me Two Weeks and a Holiday in Traffic →](/notes/2026/04/07/when-ai-costs-you-more-than-time.html)
 
-*The Telegram bot build:* [The AI Architect: Wrestling ChatGPT into Building a Robust Telegram-to-MikroTik Workflow →](/notes/2025/11/21/the-ai-architect-wrestling-chatgpt-into-building-a-robust-telegram-to-mikrotik-workflow/)
+*The Telegram bot build:* [The AI Architect: Wrestling ChatGPT into Building a Robust Telegram-to-MikroTik Workflow →](/notes/2025/11/21/the-ai-architect-wrestling-chatgpt-into-building-a-robust-telegram-to-mikrotik-workflow.html)

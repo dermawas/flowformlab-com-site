@@ -74,9 +74,34 @@ plugins:
   - jekyll-paginate   # ← added for pagination
 
 # ------------------------------------------------------------
+# Files of the repo that are not pages of the site
+# ------------------------------------------------------------
+exclude:
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+
+# ------------------------------------------------------------
 # Default settings for new posts and pages
 # ------------------------------------------------------------
 defaults:
+  # The story chapters stay on the site, but out of the sitemap. The "noindex" tag for them
+  # is in _includes/head/custom.html (Seno, 2026-12-29, after AdSense's "Low-value content").
+  - scope:
+      path: "_posts/2025-11-30-*"
+    values:
+      sitemap: false
+  - scope:
+      path: "fiction.md"
+    values:
+      sitemap: false
+  # The CMS login page
+  - scope:
+      path: "admin"
+    values:
+      sitemap: false
   # Applies to all posts
   - scope:
       path: ""

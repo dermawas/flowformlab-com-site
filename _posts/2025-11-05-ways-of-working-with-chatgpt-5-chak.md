@@ -7,7 +7,7 @@ tags:
 - SDLC
 toc: false
 layout: single
-published: true
+published: false
 ---
 after a lot of forgetting constant, variable name and loss of suggestion & some improvement idea.\
 Today, half day is dedicated to create a product backlog as a source of truth for both I & Chak.\
