@@ -100,7 +100,7 @@ None of these are big. That's the point. Small gaps are the ones I used to give 
 
 **It guesses, and the guess can be wrong.** A bowl of noodles at four in the afternoon became "Snack". It told me it was a guess and asked. That's fine for a name. For an amount or a date, I look every time. When I tested the receipt scanner, the AI once read a date on a receipt two years off.
 
-**An order is not a purchase.** For shares, a price on the screen is only what I offered to pay. So the tool for shares takes its numbers from the broker's trade confirmation, and it refuses the entry if the price, the fee and the total don't agree. I tested it by rebuilding three old trades on a copy of the book. I haven't saved a new purchase with it yet.
+**An order is not a purchase.** For shares, a price on the screen is only what I offered to pay. So the tool for shares takes its numbers from the broker's trade confirmation, and it refuses the entry if the price, the fee and the total don't agree. I tested it by rebuilding three old trades on a copy of the book. The first new purchase I saved with it has the same lines as one I had typed by hand.
 
 ## What leaves my server
 
